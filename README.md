@@ -11,7 +11,7 @@
 1. 在游戏中输入 `/xlsettings`，进入第三方插件库设置。
 2. 添加以下地址并保存：
 
-   `https://raw.githubusercontent.com/KKLico/DalamudPlugins/main/plugins.json`
+   `https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/plugins.json`
 
 3. 输入 `/xlplugins`，搜索「新月岛罐子助手」并安装。
 4. 输入 `/potbridge` 打开插件，检查所需依赖并配置后启动。
@@ -22,6 +22,6 @@
 
 ## 下载与更新
 
-[GitHub Releases](https://github.com/KKLico/DalamudPlugins/releases) 提供发布包。使用第三方库安装后，可以在 Dalamud 插件管理器中检查更新。
+[GitHub Releases](https://github.com/GaoziRowsic/DalamudPlugins/releases) 提供发布包。使用第三方库安装后，可以在 Dalamud 插件管理器中检查更新。
 
 插件包附带 OmenTools 与 GuerrillaNtp 的许可及来源说明。
