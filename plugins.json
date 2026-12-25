@@ -3,7 +3,7 @@
     "Author": "Gaozi",
     "Name": "新月岛罐子助手",
     "InternalName": "CrescentPotBridge",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.0.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "同岛实测缓存、Bocchi众包参考与Linker计时，自主寻宝可选Navex或vnavmesh",
@@ -16,10 +16,10 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/GaoziRowsic/CrescentPotBridge",
-    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.0/CrescentPotBridge-1.0.0.0-public.zip",
-    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.0/CrescentPotBridge-1.0.0.0-public.zip",
+    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.1/CrescentPotBridge-1.0.0.1-public.zip",
+    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.1/CrescentPotBridge-1.0.0.1-public.zip",
     "IconUrl": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/CrescentPotBridge/icon.png",
-    "LastUpdate": "1798034704",
+    "LastUpdate": "1798160816",
     "IsHide": false,
     "IsTestingExclusive": false
   }
