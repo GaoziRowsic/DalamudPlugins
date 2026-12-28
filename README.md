@@ -2,9 +2,15 @@
 
 ## 新月岛罐子助手
 
-作者：Gaozi。当前版本：v1.0.0.0。适用于国服 Dalamud API 15。
+作者：Gaozi。当前版本：v1.0.0.2。适用于国服 Dalamud API 15。
 
 支持南北岛固定循环或轮换、罐子刷新计时、自主寻宝与续罐、自动复活、导航及岛内四种钱币自动兑换等功能。
+
+## v1.0.0.2 主要更新
+
+- 兼容新版 Daily Routines（2.3.3.1+）唯一模块标识符，保留旧名称回退与精准放行机制。
+- 修复北岛续罐死亡复活后的职业套装恢复与三元同步稳定检查，加入统一 15 秒等待上限与独立一次故障退岛，在幻境村最多请求切装 5 次，用完后等待手动切回原职业，并保留 `[GEAR]` 诊断日志。
+- 修复北岛续罐发现宝箱且 `1531` 消失后的遇怪自动脱战与主动撤离，记录首次有效交互前 `1531` 基线并恢复全部四场景严格开箱证据核验，并将已确认开箱结果跨长战斗保留（遵守 600 秒整轮时限）。
 
 ## 安装
 
@@ -13,15 +19,16 @@
 
    `https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/plugins.json`
 
-3. 输入 `/xlplugins`，搜索「新月岛罐子助手」并安装。
+3. 输入 `/xlplugins`，搜索「新月岛罐子助手」并安装或更新。
 4. 输入 `/potbridge` 打开插件，检查所需依赖并配置后启动。
 
 ## 依赖
 
-需要 Daily Routines、Bocchi 和 vnavmesh。副本外启动需要 Lifestream；可选 Navex 用于自主寻宝。Eureka Linker 提供补充计时。按所选战斗联动功能启用对应的战斗插件。具体模块要求可通过助手的依赖检查查看。
+需要 Daily Routines、Bocchi 和 vnavmesh。副本外启动需要 Lifestream；可选 Navex 用于自主寻宝。Eureka Linker 提供补充计时。按所选战斗联动功能启用对应的战斗插件。
 
-## 下载与更新
+## 下载与源码
 
-[GitHub Releases](https://github.com/GaoziRowsic/DalamudPlugins/releases) 提供发布包。使用第三方库安装后，可以在 Dalamud 插件管理器中检查更新。
+- 发布包：[GitHub Releases](https://github.com/GaoziRowsic/DalamudPlugins/releases)
+- 开源源码：[GaoziRowsic/CrescentPotBridge](https://github.com/GaoziRowsic/CrescentPotBridge)（GPL-3.0）
 
 插件包附带 OmenTools 与 GuerrillaNtp 的许可及来源说明。
