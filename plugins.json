@@ -3,7 +3,7 @@
     "Author": "Gaozi",
     "Name": "新月岛罐子助手",
     "InternalName": "CrescentPotBridge",
-    "AssemblyVersion": "1.0.0.4",
+    "AssemblyVersion": "1.0.0.5",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "同岛实测缓存、Bocchi众包参考与Linker计时，自主寻宝可选Navex或vnavmesh",
@@ -16,12 +16,12 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/GaoziRowsic/CrescentPotBridge",
-    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.4/CrescentPotBridge-1.0.0.4-public.zip",
-    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.4/CrescentPotBridge-1.0.0.4-public.zip",
+    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.5/CrescentPotBridge-1.0.0.5-public.zip",
+    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.5/CrescentPotBridge-1.0.0.5-public.zip",
     "IconUrl": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/CrescentPotBridge/icon.png",
-    "LastUpdate": "1798554692",
+    "LastUpdate": "1798557752",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "南北岛水晶改用原生魔路，岛内和幻境村启动不再要求 Lifestream。新增窗口归属保护，修复退岛、风脉导航、接近宝箱和南岛续罐收尾共五项问题。"
+    "Changelog": "收紧原生水晶交互距离并改按实际水晶对象坐标判断，菜单打开失败后尝试重新靠近后再交互。南北岛实测待验证，6个复核边界问题留待观察。"
   }
 ]
