@@ -2,9 +2,13 @@
 
 ## 新月岛罐子助手
 
-作者：Gaozi。当前版本：v1.0.0.3。适用于国服 Dalamud API 15。
+作者：Gaozi。当前版本：v1.0.0.4。适用于国服 Dalamud API 15。
 
 支持南北岛固定循环或轮换、罐子刷新计时、自主寻宝与续罐、自动复活、导航及岛内四种钱币自动兑换等功能。
+
+## v1.0.0.4 主要更新
+
+- 南北岛水晶改用原生魔路，岛内和幻境村启动不再要求 Lifestream。新增窗口归属保护，修复退岛、风脉导航、接近宝箱和南岛续罐收尾共五项问题。
 
 ## v1.0.0.3 主要更新
 
@@ -28,7 +32,7 @@
 
 ## 依赖
 
-需要 Daily Routines、Bocchi 和 vnavmesh。副本外启动需要 Lifestream；可选 Navex 用于自主寻宝。Eureka Linker 提供补充计时。按所选战斗联动功能启用对应的战斗插件。
+需要 Daily Routines、Bocchi 和 vnavmesh。从其他地点自动前往幻境村需要 Lifestream。可选 Navex 用于自主寻宝。Eureka Linker 提供补充计时。按所选战斗联动功能启用对应的战斗插件。
 
 ## 下载与源码
 
