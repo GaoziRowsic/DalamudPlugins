@@ -3,7 +3,7 @@
     "Author": "Gaozi",
     "Name": "新月岛罐子助手",
     "InternalName": "CrescentPotBridge",
-    "AssemblyVersion": "1.0.0.2",
+    "AssemblyVersion": "1.0.0.3",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "同岛实测缓存、Bocchi众包参考与Linker计时，自主寻宝可选Navex或vnavmesh",
@@ -16,12 +16,12 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/GaoziRowsic/CrescentPotBridge",
-    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.2/CrescentPotBridge-1.0.0.2-public.zip",
-    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.2/CrescentPotBridge-1.0.0.2-public.zip",
+    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.3/CrescentPotBridge-1.0.0.3-public.zip",
+    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.3/CrescentPotBridge-1.0.0.3-public.zip",
     "IconUrl": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/CrescentPotBridge/icon.png",
-    "LastUpdate": "1798433623",
+    "LastUpdate": "1798516831",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "v1.0.0.2: 1) 兼容新版 DR (2.3.3.1+) 唯一模块标识符（优先查 m_*，null/异常回退旧名，严格尊重 true/false，保留精准放行与去重 [DEPS]/[COMMAND] 日志）；2) 修复北岛续罐死亡后职业套装恢复（三元同步稳定检查、统一 15 秒等待上限防止持续不同步/不可读阻塞、3s×5 快速重试 + 15s 低频退避、独立一次故障退岛且不消耗/重置普通找岛额度、幻境村一次恢复重试与防循环、无效套装仅临时禁用自动忍者并新增 [GEAR] 日志）；3) 修复北岛续罐发现宝箱后 1531 消失无法自动脱战、记录首次有效交互前 1531 基线并恢复全部四场景严格开箱证据核验，并将已确认开箱结果跨长战斗保留（600 秒整轮时限不重置）。 4) 宝箱短暂不可读或读取到其他对象时等待本次开箱证据。幻境村最多尝试恢复套装 5 次，确认手动修正后自动继续。"
+    "Changelog": "基于 v1.0.0.1，兼容 DR 新旧模块标识，改进北岛续罐切忍者后的套装恢复。"
   }
 ]
