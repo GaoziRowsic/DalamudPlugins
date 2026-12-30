@@ -3,7 +3,7 @@
     "Author": "Gaozi",
     "Name": "新月岛罐子助手",
     "InternalName": "CrescentPotBridge",
-    "AssemblyVersion": "1.0.0.5",
+    "AssemblyVersion": "1.0.0.6",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "同岛实测缓存、Bocchi众包参考与Linker计时，自主寻宝可选Navex或vnavmesh",
@@ -16,12 +16,12 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/GaoziRowsic/CrescentPotBridge",
-    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.5/CrescentPotBridge-1.0.0.5-public.zip",
-    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.5/CrescentPotBridge-1.0.0.5-public.zip",
+    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.6/CrescentPotBridge-1.0.0.6-public.zip",
+    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.6/CrescentPotBridge-1.0.0.6-public.zip",
     "IconUrl": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/CrescentPotBridge/icon.png",
-    "LastUpdate": "1798557752",
+    "LastUpdate": "1798616925",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "收紧原生水晶交互距离并改按实际水晶对象坐标判断，菜单打开失败后尝试重新靠近后再交互。南北岛实测待验证，6个复核边界问题留待观察。"
+    "Changelog": "修复自主寻宝误选普通宝箱的问题，增加专属箱重扫、奖励核验及财宝消失后的续罐等待。"
   }
 ]
