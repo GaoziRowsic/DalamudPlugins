@@ -3,7 +3,7 @@
     "Author": "Gaozi",
     "Name": "新月岛罐子助手",
     "InternalName": "CrescentPotBridge",
-    "AssemblyVersion": "1.0.0.8",
+    "AssemblyVersion": "1.0.0.9",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "同岛实测优先，Bocchi、Linker、DR 同级计时，自主寻宝可选Navex或vnavmesh",
@@ -16,12 +16,12 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/GaoziRowsic/CrescentPotBridge",
-    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.8/CrescentPotBridge-1.0.0.8-public.zip",
-    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.8/CrescentPotBridge-1.0.0.8-public.zip",
+    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.9/CrescentPotBridge-1.0.0.9-public.zip",
+    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.9/CrescentPotBridge-1.0.0.9-public.zip",
     "IconUrl": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/CrescentPotBridge/icon.png",
-    "LastUpdate": "1798734291",
+    "LastUpdate": "1798735112",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "完善 DR 内部计时、信息栏南北罐识别，新增 DR 聊天通知作为补充。三种途径合计一票，同向容差 60 秒。「日志与诊断」可关闭助手聊天提示。"
+    "Changelog": "移除 DR 魔法罐聊天通知计时，保留同岛内部记录、备用缓存、信息栏南北罐识别及 60 秒同向容差。助手聊天提示开关与日志记录保持不变。"
   }
 ]
