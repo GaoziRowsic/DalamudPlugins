@@ -3,7 +3,7 @@
     "Author": "Gaozi",
     "Name": "新月岛罐子助手",
     "InternalName": "CrescentPotBridge",
-    "AssemblyVersion": "1.0.0.9",
+    "AssemblyVersion": "1.0.0.10",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "同岛实测优先，Bocchi、Linker、DR 同级计时，自主寻宝可选Navex或vnavmesh",
@@ -16,12 +16,12 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/GaoziRowsic/CrescentPotBridge",
-    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.9/CrescentPotBridge-1.0.0.9-public.zip",
-    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.9/CrescentPotBridge-1.0.0.9-public.zip",
+    "DownloadLinkInstall": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.10/CrescentPotBridge-1.0.0.10-public.zip",
+    "DownloadLinkUpdate": "https://github.com/GaoziRowsic/DalamudPlugins/releases/download/v1.0.0.10/CrescentPotBridge-1.0.0.10-public.zip",
     "IconUrl": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/CrescentPotBridge/icon.png",
-    "LastUpdate": "1798735112",
+    "LastUpdate": "1798809238",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "移除 DR 魔法罐聊天通知计时，保留同岛内部记录、备用缓存、信息栏南北罐识别及 60 秒同向容差。助手聊天提示开关与日志记录保持不变。"
+    "Changelog": "南北岛自主寻宝可骑乘使用圣灵药，适用于首箱和续罐。北岛续罐隐遁时保持步行。骑乘无回执时安全下坐骑重试，未收到方向提示不消耗候选点排除次数。"
   }
 ]
